@@ -1,0 +1,1 @@
+![DB Schema](https://github.com/YounglanHong/Cheerleader/blob/master/DB_Schema_cheer.png)
